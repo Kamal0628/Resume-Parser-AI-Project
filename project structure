@@ -1,0 +1,5 @@
+ai-resume-parser/
+├── app.py          # Flask backend — ML model, API routes, embedded UI
+├── index.html      # Standalone frontend (connects to localhost:5000)
+├── Resume.csv      # (Optional) Kaggle resume dataset
+└── README.md
